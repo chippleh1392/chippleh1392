@@ -130,7 +130,7 @@
           data-testid="lang-progress"
           x="0"
           y="0"
-          width="96.84"
+          width="96.82"
           height="8"
           fill="#336790"
         />
@@ -138,9 +138,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="96.84"
+          x="96.82"
           y="0"
-          width="82.12"
+          width="82.11"
           height="8"
           fill="#f1e05a"
         />
@@ -148,9 +148,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="178.96"
+          x="178.93"
           y="0"
-          width="60.14"
+          width="60.19"
           height="8"
           fill="#3178c6"
         />
@@ -158,9 +158,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="239.10000000000002"
+          x="239.12"
           y="0"
-          width="34.9"
+          width="34.89"
           height="8"
           fill="#3572A5"
         />
@@ -168,7 +168,7 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="274"
+          x="274.01"
           y="0"
           width="31.08"
           height="8"
@@ -178,9 +178,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="305.08"
+          x="305.09"
           y="0"
-          width="23.29"
+          width="23.28"
           height="8"
           fill="#67b8de"
         />
@@ -200,7 +200,7 @@
           data-testid="lang-progress"
           x="343.43"
           y="0"
-          width="16.58"
+          width="16.57"
           height="8"
           fill="#7355dd"
         />
@@ -211,7 +211,7 @@
     <g class="stagger" style="animation-delay: 450ms">
       <circle cx="5" cy="6" r="5" fill="#336790" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        PLpgSQL 27.67%
+        PLpgSQL 27.66%
       </text>
     </g>
   </g><g transform="translate(0, 25)">
@@ -225,7 +225,7 @@
     <g class="stagger" style="animation-delay: 750ms">
       <circle cx="5" cy="6" r="5" fill="#3178c6" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        TypeScript 17.18%
+        TypeScript 17.20%
       </text>
     </g>
   </g><g transform="translate(0, 75)">
